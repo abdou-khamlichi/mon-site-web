@@ -1,0 +1,35 @@
+/* Changer la couleur de fond et la police de toute la page */
+body {
+    background-color: #f0f8ff; /* Un bleu très doux */
+    font-family: Arial, sans-serif; /* Une écriture propre */
+    margin: 20px;
+}
+
+/* Styliser le titre principal */
+h1 {
+    color: #2c3e50; /* Bleu foncé */
+    text-align: center; /* Centrer le titre */
+}
+
+/* Styliser les sous-titres */
+h2 {
+    color: #e99990; /* Rouge / Orange */
+}
+/* Apparence de l'image */
+img {
+    max-width: 100%;       /* L'image ne dépassera pas de l'écran */
+    border-radius: 12px;   /* Arrondit les 4 coins de l'image */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Crée une petite ombre portée */
+}
+
+/* Apparence du lien */
+a {
+    color: #1b9df4;        /* Une jolie couleur bleue moderne */
+    text-decoration: none; /* Enlève le trait souligné sous le lien */
+    font-weight: bold;     /* Met le texte du lien en gras */
+}
+
+/* Effet au survol de la souris sur le lien */
+a:hover {
+    text-decoration: underline; /* Le trait apparaît uniquement quand la souris passe dessus */
+}
