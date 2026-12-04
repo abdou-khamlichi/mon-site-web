@@ -1,4 +1,3 @@
-
 /* Changer la couleur de fond et la police de toute la page */
 body {
     background-color: #f0f8ff; /* Un bleu très doux */
@@ -103,12 +102,12 @@ button[type="submit"] {
 button[type="submit"]:hover {
     background-color: #219150; /* Vert un peu plus foncé */
 }
-/* Style et taille de la vidéo */
+/* Taille exacte de 13 cm x 13 cm pour la vidéo */
 video {
-    max-width: 600px;       /* Limite la largeur maximale à 600 pixels */
-    width: 100%;            /* S'adapte automatiquement sur mobile */
-    height: auto;           /* Conserve les proportions de la vidéo */
-    display: block;         /* Permet de la centrer */
-    margin: 20px auto;      /* Centre la vidéo horizontalement avec de l'espace autour */
-    border-radius: 8px;     /* Coins légèrement arrondis */
+    width: 13cm;
+    height: 13cm;
+    object-fit: cover;       /* Évite de déformer ou d'étirer l'image de la vidéo */
+    display: block;          /* Permet de la centrer */
+    margin: 20px auto;       /* Centre la vidéo avec de l'espace autour */
+    border-radius: 8px;      /* Coins légèrement arrondis */
 }
