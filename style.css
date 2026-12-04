@@ -1,3 +1,4 @@
+
 /* Changer la couleur de fond et la police de toute la page */
 body {
     background-color: #f0f8ff; /* Un bleu très doux */
@@ -32,4 +33,82 @@ a {
 /* Effet au survol de la souris sur le lien */
 a:hover {
     text-decoration: underline; /* Le trait apparaît uniquement quand la souris passe dessus */
+}
+/* Définir une largeur maximale pour que le site reste lisible sur grand écran */
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    max-width: 800px; /* Le contenu ne dépassera pas 800 pixels de large */
+    margin: 0 auto;   /* Centre tout le contenu au milieu de la page */
+    padding: 20px;
+}
+
+/* Rendre les images totalement adaptatives */
+img {
+    max-width: 100%;  /* L'image s'adapte automatiquement à la largeur de l'écran */
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Règle spéciale pour les écrans de téléphone (Mobile) */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+        background-color: #e6f2ff; /* Couleur légèrement différente sur mobile */
+    }
+    
+    h1 {
+        font-size: 1.8em; /* Réduit un peu la taille du titre sur mobile */
+    }
+}
+/* Style du bloc de formulaire */
+form {
+    background-color: #ffffff; /* Fond blanc pour faire ressortir le formulaire */
+    padding: 20px;            /* Espace à l'intérieur du bloc */
+    border-radius: 10px;      /* Coins arrondis du cadre */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Petite ombre légère */
+}
+
+/* Style des étiquettes (ex: "Votre nom :") */
+label {
+    font-weight: bold;        /* Mettre le texte en gras */
+    color: #2c3e50;
+}
+
+/* Style des zones de saisie (nom et message) */
+input[type="text"], textarea {
+    width: 100%;              /* La zone prend toute la largeur disponible */
+    padding: 10px;            /* Plus d'espace à l'intérieur pour écrire à l'aise */
+    margin-top: 5px;          /* Espace au-dessus */
+    margin-bottom: 15px;      /* Espace en dessous */
+    border: 1px solid #ccc;   /* Une bordure fine grise */
+    border-radius: 6px;       /* Coins légèrement arrondis */
+    font-family: inherit;     /* Utiliser la même police que le reste de la page */
+    box-sizing: border-box;   /* Évite que la case ne dépasse du cadre */
+}
+
+/* Style du bouton d'envoi */
+button[type="submit"] {
+    background-color: #27ae60; /* Une jolie couleur verte */
+    color: white;              /* Texte écrit en blanc */
+    border: none;              /* Pas de bordure noire moche */
+    padding: 12px 20px;        /* Taille du bouton */
+    font-size: 16px;           /* Taille du texte du bouton */
+    border-radius: 6px;        /* Coins arrondis */
+    cursor: pointer;           /* Le curseur devient une petite main au survol */
+}
+
+/* Changement de couleur du bouton quand on passe la souris dessus */
+button[type="submit"]:hover {
+    background-color: #219150; /* Vert un peu plus foncé */
+}
+/* Style et taille de la vidéo */
+video {
+    max-width: 600px;       /* Limite la largeur maximale à 600 pixels */
+    width: 100%;            /* S'adapte automatiquement sur mobile */
+    height: auto;           /* Conserve les proportions de la vidéo */
+    display: block;         /* Permet de la centrer */
+    margin: 20px auto;      /* Centre la vidéo horizontalement avec de l'espace autour */
+    border-radius: 8px;     /* Coins légèrement arrondis */
 }
