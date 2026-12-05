@@ -104,8 +104,8 @@ button[type="submit"]:hover {
 }
 /* Taille exacte de 13 cm x 13 cm pour la vidéo */
 video {
-    width: 13cm;
-    height: 13cm;
+    width: 9cm;
+    height: 9cm;
     object-fit: cover;       /* Évite de déformer ou d'étirer l'image de la vidéo */
     display: block;          /* Permet de la centrer */
     margin: 20px auto;       /* Centre la vidéo avec de l'espace autour */
@@ -121,3 +121,4 @@ footer {
     border-radius: 8px;
     font-size: 14px;
 }
+
